@@ -1,0 +1,36 @@
+{
+  "username": "vivekchh123-collab",
+  "name": "VIVEK",
+  "fullName": "Vivek Chaurasiya",
+  "role": "ECE student & full-stack developer",
+  "location": "",
+  "photoCrop": null,
+  "about": [
+    { "message": "building full-stack and embedded projects", "date": "now" },
+    { "message": "learning DSA, VLSI design and RISC-V", "date": "this week" },
+    { "message": "shipped DSA Path, a LeetCode progress tracker", "date": "Oct 2026" },
+    { "message": "pushed my first public projects", "date": "2026" }
+  ],
+  "stack": ["c", "cplusplus", "python", "javascript", "typescript", "react", "nextdotjs", "nodedotjs",
+            "express", "tailwindcss", "mongodb", "postgresql", "supabase", "docker", "git", "arduino"],
+  "projects": [
+    { "repo": "DSA_PATH", "url": "https://github.com/vivekchh123-collab/DSA_PATH", "description": "LeetCode problems sorted by topic and difficulty, with progress tracking.", "language": "TypeScript", "tags": ["Next.js", "Clerk", "Supabase"] },
+    { "repo": "Portfolio_26", "url": "https://github.com/vivekchh123-collab/Portfolio_26", "description": "A dynamic developer portfolio and credential showcase.", "language": "TypeScript", "tags": ["Next.js", "Clerk", "Supabase"] },
+    { "repo": "DRISHTI_26", "url": "https://github.com/vivekchh123-collab/DRISHTI_26", "description": "GIS decision support that maps multi-hazard red zones for disaster teams.", "language": "Python", "tags": ["GIS", "SIH26191"] },
+    { "repo": "ExpenseTrackerApp", "url": "https://github.com/vivekchh123-collab/ExpenseTrackerApp", "description": "A mobile expense tracker with sign-in and a calendar view.", "language": "TypeScript", "tags": ["Expo", "React Native", "Clerk"] }
+  ],
+  "links": [
+    { "label": "Portfolio", "icon": "vercel", "url": "https://portfolio-26-virid.vercel.app/?viewUser=user_3HDAIDZD1hsg97NFJ7L8LJRd3e4" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/vivekchh123-collab" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com/in/vivek-chaurasiya-4417053a3" },
+    { "label": "Email", "icon": "gmail", "url": "mailto:vivekchh123@gmail.com" }
+  ],
+  "colours": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+               "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+               "portrait": ["#F7D3CD", "#F4ADA4", "#F08A80", "#E84A47", "#E1141A", "#9A0B10", "#4E0509"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+              "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+              "portrait": ["#3A0E11", "#5A0D12", "#9A1218", "#C0131A", "#E1141A", "#FF5A5E", "#FFB3B0"] }
+  }
+}
