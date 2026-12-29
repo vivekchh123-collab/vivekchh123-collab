@@ -8,11 +8,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: C, C++, Python, JavaScript, TypeScript, React, Next.js, Node.js, Express, Tailwind CSS, MongoDB, PostgreSQL, Supabase, Docker, Git, Arduino"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="215 commits, 0 PRs, 0 issues, 0 stars, 15 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 47%, Python 36%, JavaScript 12%, CSS 3%, C++ 2%, Other 0%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="217 commits, 0 PRs, 0 issues, 0 stars, 15 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 48%, Python 35%, JavaScript 11%, CSS 3%, C++ 2%, Other 1%"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="231 contributions, current streak 3 days, longest streak 9 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="233 contributions, current streak 5 days, longest streak 9 days"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" width="100%" alt="Projects"></picture>
